@@ -1,0 +1,6 @@
+{
+  "name": "Baltistan Resort",
+  "description": "Luxury mountain resort website in Skardu, Gilgit-Baltistan with 3D depth, editorial aesthetics, and booking enquiry system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
